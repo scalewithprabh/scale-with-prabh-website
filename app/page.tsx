@@ -91,7 +91,8 @@ export default function Home() {
         <div className="hero-grid">
           <motion.div className="hero-copy" initial={{ opacity: 0, y: 28 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .8 }}>
             <div className="eyebrow"><span className="eyebrow-mark">✳</span> CREATIVE STRATEGY. DIGITAL GROWTH.</div>
-            <h1>Make your brand<br/>impossible to <em>ignore.</em></h1>
+           
+            <h1>Digital Marketing & SEO Services in Ludhiana<br/><em>Make Your Brand Impossible to Ignore.</em></h1>
             <p className="hero-lede">Thoughtful digital marketing, standout creative and modern web experiences to help your business show up, connect and grow.</p>
             <div className="hero-actions">
               <a className="btn btn-gold" href="#contact">Start a project <ArrowUpRight size={17}/></a>
