@@ -93,8 +93,9 @@ export default function Home() {
             <div className="eyebrow"><span className="eyebrow-mark">✳</span> CREATIVE STRATEGY. DIGITAL GROWTH.</div>
            
             <h1>Digital Marketing & SEO Services in Ludhiana<br/><em>Make Your Brand Impossible to Ignore.</em></h1>
-            <p className="hero-lede">Thoughtful digital marketing, standout creative and modern web experiences to help your business show up, connect and grow.</p>
-            <div className="hero-actions">
+            <p className="hero-lede">
+  Scale with Prabh offers digital marketing, SEO, local SEO, website design, social media management and Meta Ads services in Ludhiana, Punjab, helping businesses grow their online presence.
+</p>
               <a className="btn btn-gold" href="#contact">Start a project <ArrowUpRight size={17}/></a>
               <a className="text-link" href="#services">Explore services <ArrowDownRight size={17}/></a>
             </div>
