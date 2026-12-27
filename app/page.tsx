@@ -98,7 +98,7 @@ export default function Home() {
 </p>
               <a className="btn btn-gold" href="#contact">Start a project <ArrowUpRight size={17}/></a>
               <a className="text-link" href="#services">Explore services <ArrowDownRight size={17}/></a>
-            </div>
+      
             <div className="hero-note"><span className="mini-stars">✳ ✳ ✳</span><span>Strategy-led. Creative-minded. Built around your goals.</span></div>
           </motion.div>
           <motion.div className="hero-visual" initial={{ opacity: 0, scale: .92, rotate: 2 }} animate={{ opacity: 1, scale: 1, rotate: 0 }} transition={{ duration: 1, delay: .15 }}>
