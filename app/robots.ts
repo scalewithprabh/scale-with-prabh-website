@@ -8,6 +8,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://scale-with-prabh-website.vercel.app/sitemap.xml",
+    sitemap:
+      "https://scale-with-prabh-website-git-main-scale-with-prabh.vercel.app/sitemap.xml",
   };
 }
