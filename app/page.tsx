@@ -14,7 +14,7 @@ const PHONE = "917973114709";
 const EMAIL = "prabhjot8603@gmail.com";
 const INSTAGRAM = "https://www.instagram.com/scale.with.prabh/";
 const FACEBOOK = "https://www.facebook.com/profile.php?id=61598081185908";
-const LINKEDIN = "https://www.linkedin.com/";
+const LINKEDIN = "https://www.linkedin.com/in/prabhjot-kaur-63814243b/";
 
 const services = [
   { n: "01", title: "Search Engine Optimization", tag: "SEO", desc: "Build long-term visibility with thoughtful keyword research, on-page improvements and search-friendly content.", icon: Search },
