@@ -42,11 +42,34 @@ const faqs = [
   ["How do I get started?", "Send an enquiry with your name, contact details and service requirement. We'll use it to understand what you need and discuss the next step."]
 ];
 
+
 const projects = [
-  { no: "01", type: "WEBSITE DESIGN · LOCAL SEO", title: "KHRAOUD FITNESS", desc: "A fitness business website concept focused on service presentation, user experience and local search foundations.", img: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=85", label: "Fitness website project" },
-  { no: "02", type: "SOCIAL MEDIA · GRAPHIC DESIGN", title: "SOCIAL CONTENT STUDIO", desc: "Creative social media layouts and visual directions designed to make brand communication clearer.", img: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=1200&q=85", label: "Social media creative" },
-  { no: "03", type: "SEO · CONTENT STRATEGY", title: "SEARCH VISIBILITY", desc: "Practical SEO work including keyword research, on-page structure and Search Console learning.", img: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=85", label: "SEO analytics dashboard" }
+  {
+    no: "01",
+    type: "WEBSITE DESIGN · LOCAL SEO",
+    title: "KHRAOUD FITNESS",
+    desc: "A portfolio website project demonstrating fitness website design, WordPress development, on-page SEO and local search optimization for a fitness business in Ludhiana.",
+    img: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=85",
+    label: "Fitness website design and local SEO portfolio project by Scale with Prabh"
+  },
+  {
+    no: "02",
+    type: "SOCIAL MEDIA · GRAPHIC DESIGN",
+    title: "SOCIAL CONTENT STUDIO",
+    desc: "A creative portfolio showcasing social media graphic design, visual branding, content planning and engaging social media creatives.",
+    img: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=1200&q=85",
+    label: "Social media graphic design and content creation portfolio by Scale with Prabh"
+  },
+  {
+    no: "03",
+    type: "SEO · CONTENT STRATEGY",
+    title: "SEARCH VISIBILITY",
+    desc: "A digital marketing practice project covering keyword research, on-page SEO, Google Search Console and search visibility optimization.",
+    img: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=85",
+    label: "SEO keyword research and Google Search Console portfolio project by Scale with Prabh"
+  }
 ];
+
 
 function whatsapp(message: string) {
   return `https://wa.me/${PHONE}?text=${encodeURIComponent(message)}`;
