@@ -4,7 +4,7 @@ import Script from "next/script";
 import "./globals.css";
 
 const siteUrl = "https://scale-with-prabh-website.vercel.app";
-const GTM_ID = "GTM-K9X4RZWK";
+const GTM_ID = "GTM-NJ3PBLH3";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -119,7 +119,6 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        {/* Google Tag Manager - fallback */}
         <noscript>
           <iframe
             src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
@@ -130,11 +129,7 @@ export default function RootLayout({
           />
         </noscript>
 
-        {/* Google Tag Manager */}
-        <Script
-          id="google-tag-manager"
-          strategy="afterInteractive"
-        >
+        <Script id="google-tag-manager" strategy="afterInteractive">
           {`
             (function(w,d,s,l,i){
               w[l]=w[l]||[];
@@ -152,7 +147,6 @@ export default function RootLayout({
           `}
         </Script>
 
-        {/* Website Schema Markup */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -165,3 +159,4 @@ export default function RootLayout({
     </html>
   );
 }
+
