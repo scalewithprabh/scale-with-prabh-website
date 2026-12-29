@@ -83,7 +83,7 @@ const schema = {
       description:
         "Digital marketing, SEO, local SEO, website design, social media management, content creation and Meta Ads services.",
       email: "prabhjot8603@gmail.com",
-      telephone: "+91 79731 14709",
+
       founder: {
         "@type": "Person",
         name: "Prabjot Kaur",
